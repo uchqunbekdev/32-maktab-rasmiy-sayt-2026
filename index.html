@@ -1,0 +1,169 @@
+
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b59">
+<title>32-Maktab | Rasmiy portal</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#14233d;background:#fff}
+header{background:#102b59;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;position:sticky;top:0;z-index:5}
+.brand{font-size:22px;font-weight:bold;color:#e7c879}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e7c879}
+.hero{padding:80px 8%;background:linear-gradient(120deg,#091b39,#17447f);color:white;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.hero h1{font-size:clamp(35px,6vw,65px);margin:15px 0}
+.hero h1 span{color:#e7c879}
+.hero p{line-height:1.8;color:#d9e3f2;max-width:550px}
+.circle{font-size:130px;font-weight:bold;color:#e7c879;border:4px solid #d5ad55;border-radius:50%;width:260px;height:260px;display:grid;place-items:center}
+.btn{display:inline-block;background:#d5ad55;color:#102b59;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:65px 8%}
+h2{color:#102b59;font-size:34px}
+.sub{color:#d5ad55;font-size:12px;font-weight:bold;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 25px #102b5915;border:1px solid #e5eaf1}
+.card img,.card video{width:100%;height:220px;object-fit:cover;background:#e8edf5}
+.card div{padding:15px}
+.card h3{color:#102b59}
+.card p{color:#66748b;line-height:1.6}
+.tinted{background:#f3f6fb}
+.contact{background:#102b59;color:white}
+.contact h2{color:white}
+footer{background:#091b39;color:white;padding:28px 8%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.admin{background:#f3f6fb}
+.panel{background:white;padding:22px;border-radius:12px;max-width:650px;border:1px solid #dce4ef}
+input,textarea,select{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #ccd6e5;border-radius:6px}
+label{font-weight:bold;font-size:14px}
+.hidden{display:none}
+.notice{padding:12px;background:#fff5d9;border-radius:7px;color:#73551b}
+@media(max-width:650px){.hero{display:block;padding:55px 7%}.circle{display:none}header{position:relative}nav{gap:12px}section{padding:45px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="brand">🏫 32-MAKTAB</div>
+ <nav>
+  <a href="#home">Bosh sahifa</a>
+  <a href="#news">Yangiliklar</a>
+  <a href="#gallery">Fotogalereya</a>
+  <a href="#videos">Videolar</a>
+  <a href="#achievements">Yutuqlar</a>
+  <a href="#contact">Bog‘lanish</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div>
+  <div class="sub">BILIM • ISTE'DOD • KELAJAK</div>
+  <h1>32-MAKTAB <span>RASMIY</span><br>YANGILIKLAR PORTALI</h1>
+  <p>Namangan viloyati, Yangiqo‘rg‘on tumani 32-sonli maktab hayoti, yangiliklari, tadbirlari va yutuqlari.</p>
+  <a class="btn" href="#news">Yangiliklarni ko‘rish</a>
+ </div>
+ <div class="circle">32</div>
+</div>
+
+<section id="news">
+ <div class="sub">SO‘NGGI XABARLAR</div>
+ <h2>Yangiliklar</h2>
+ <div class="cards" id="newsList">
+  <div class="card"><div><h3>Xush kelibsiz!</h3><p>32-maktab rasmiy yangiliklar portaliga xush kelibsiz.</p></div></div>
+ </div>
+</section>
+
+<section id="gallery" class="tinted">
+ <div class="sub">MAKTAB HAYOTI</div>
+ <h2>Fotogalereya</h2>
+ <div class="cards" id="photoList"></div>
+</section>
+
+<section id="videos">
+ <div class="sub">LAVHALAR</div>
+ <h2>Videolar</h2>
+ <div class="cards" id="videoList"></div>
+</section>
+
+<section id="achievements" class="tinted">
+ <div class="sub">FAXRIMIZ</div>
+ <h2>Yutuqlarimiz</h2>
+ <p>O‘quvchilarimiz va ustozlarimizning yutuqlari shu yerda e'lon qilinadi.</p>
+</section>
+
+<section id="contact" class="contact">
+ <div class="sub">BIZ BILAN ALOQA</div>
+ <h2>32-maktab bilan bog‘lanish</h2>
+ <p>Yangiliklarimizni Instagram sahifamizda ham kuzatib boring.</p>
+ <a class="btn" href="https://instagram.com/moxirjanovv_63" target="_blank">Instagram sahifasi ↗</a>
+</section>
+
+<section class="admin" id="admin">
+ <div class="sub">ADMINISTRATOR UCHUN</div>
+ <h2>Admin panel</h2>
+ <div class="panel">
+  <div class="notice">Diqqat: bu hozircha faqat sahifaning ko‘rinish qismi. Haqiqiy himoyalangan admin panel va hammaga ko‘rinadigan yuklash uchun server ulash kerak.</div>
+  <h3>Material qo‘shish</h3>
+  <label>Material turi</label>
+  <select id="kind">
+   <option value="news">Yangilik</option>
+   <option value="photo">Rasm</option>
+   <option value="video">Video</option>
+  </select>
+  <label>Sarlavha</label>
+  <input id="title" placeholder="Sarlavha yozing">
+  <label>Izoh</label>
+  <textarea id="description" placeholder="Izoh yozing"></textarea>
+  <label>Rasm yoki video (100 MB gacha)</label>
+  <input type="file" id="file" accept="image/*,video/mp4,video/webm">
+  <button class="btn" onclick="addMaterial()">Ko‘rsatish</button>
+ </div>
+</section>
+
+<footer>
+ <b>32-MAKTAB</b>
+ <span>© 2026 Rasmiy yangiliklar portali</span>
+ <span>Muallif: Uchqunbek Moxirjonov</span>
+</footer>
+
+<script>
+function addMaterial(){
+ const kind=document.getElementById("kind").value;
+ const title=document.getElementById("title").value.trim();
+ const desc=document.getElementById("description").value.trim();
+ const file=document.getElementById("file").files[0];
+
+ if(!title){alert("Sarlavha yozing!");return}
+ if(kind!=="news"&&!file){alert("Fayl tanlang!");return}
+ if(file&&file.size>100*1024*1024){alert("Fayl 100 MB dan katta!");return}
+
+ const card=document.createElement("div");
+ card.className="card";
+ if(file){
+  const url=URL.createObjectURL(file);
+  if(kind==="photo"){
+   const img=document.createElement("img");
+   img.src=url;img.alt=title;card.appendChild(img);
+  }else if(kind==="video"){
+   const video=document.createElement("video");
+   video.src=url;video.controls=true;card.appendChild(video);
+  }
+ }
+ const body=document.createElement("div");
+ const h=document.createElement("h3");h.textContent=title;
+ const p=document.createElement("p");p.textContent=desc;
+ body.append(h,p);card.appendChild(body);
+
+ const target=kind==="news"?"newsList":kind==="photo"?"photoList":"videoList";
+ document.getElementById(target).prepend(card);
+ document.getElementById("title").value="";
+ document.getElementById("description").value="";
+ document.getElementById("file").value="";
+ alert("Material shu brauzerda ko‘rsatildi. Hammaga ko‘rinishi uchun serverga ulash kerak.");
+}
+</script>
+</body>
+</html>
